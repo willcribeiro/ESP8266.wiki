@@ -1,1 +1,1 @@
-Welcome to the MicroPython-ESP8266 wiki!
+Bem vindo à Wiki da utilização do ESP8266 usando o MicroPyton
