@@ -8,8 +8,7 @@ Este tutorial têm como objetivo exemplificar a utilização e a programação d
 
 # **Piscar um LED**
 
-Inicialmente, será necessário criar um novo arquivo no VIsual Code ( a partir de agora, irei me referir ao programa apenas por Code), ao salvar o arquivo salve  com a extensão .py . Como exemplo inicial,  iremos fazer um LED piscar, utilizando o ESP.  
-Como materiais será necessário um **ESP, uma protoboard, 2 jumps, 1 led e um resistor**
+Inicialmente, será necessário criar um novo arquivo no VIsual Code ( a partir de agora, irei me referir ao programa apenas por Code), ao salvar o arquivo salve  com a extensão .py . Como exemplo inicial,  iremos fazer um LED piscar, utilizando o ESP. Como materiais será necessário um **ESP, uma protoboard, 2 jumps, 1 led e um resistor**
 
 Monte o circuito como exemplificado na imagem a baixo. 
 
