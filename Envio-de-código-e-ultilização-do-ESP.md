@@ -22,11 +22,26 @@ Copie o [codigo de exemplo](https://github.com/willcribeiro/ESP8266/blob/master/
 
 Abra o terminal no Code e acesse o local onde está salvo seu código.  Conecte o ESP ao computador pelo cabo e execute o seguinte comando via terminal, lembrando de substituir a parte em negrito por, respectivamente,  a porta USB que seu ESP está conectada e o nome que você deu ao arquivo.
 
-`ampy -p /dev/tty**USB0**  run** NomeDoArquivo.py**`
+`ampy -p /dev/ttyUSB0  run NomeDoArquivo.py`
 
 Feito isso, você acaba de enviar o código que você escreveu para o ESP, se não houve nenhum erro de montagem ou no código, o seu LED deverá estar piscando.
 
+Para utilizar outro comando,  basta mudar a função "run"  por outro comando desejado.
 
+<a href="https://ibb.co/djreJz"><img src="https://preview.ibb.co/eGRDdz/Captura_de_tela_de_2018_07_31_17_00_33.png" alt="Captura_de_tela_de_2018_07_31_17_00_33" border="0">
+
+Outra forma de de envio de código por meio de terminal é utilizando a função screen.  Esse comando abrirá no terminal a possibilidade de você programar o ESP sem a utilização de uma IDE, com a vantagem de que os códigos escritos lá,  serão já enviados para execução na placa.  Para acessar este terminal,  utilize em sua linha de comando (em linux), com o ESP conectado.
+
+`screen /dev/ttyUSB0 115200`
+
+Dê um duplo enter e se tudo ocorrer perfeitamente,  você já poderá escrever seus códigos por linha de comando. 
+
+# **Referias**
+* Tutorial Base : http://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html
+* Esptool : https://github.com/themadinventor/esptool/
+* MicroPython : http://micropython.org/download#esp8266
+* Python : http://www.python.org.br
+* Ampy : https://learn.adafruit.com/micropython-basics-load-files-and-run-code/install-ampy
 
 
 
