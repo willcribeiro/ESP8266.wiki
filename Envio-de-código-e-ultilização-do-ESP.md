@@ -36,6 +36,14 @@ Outra forma de de envio de código por meio de terminal é utilizando a função
 
 Dê um duplo enter e se tudo ocorrer perfeitamente,  você já poderá escrever seus códigos por linha de comando. 
 
+Para abilitar WIfi
+
+`import webrepl_setup`
+
+`ap_if = network.WLAN(network.AP_IF)`
+
+`ap_if.config(essid="dinalinda", authmode=network.AUTH_WPA_WPA2_PSK, password="dinalinda")`
+
 # **Referias**
 * Tutorial Base : http://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html
 * Esptool : https://github.com/themadinventor/esptool/
