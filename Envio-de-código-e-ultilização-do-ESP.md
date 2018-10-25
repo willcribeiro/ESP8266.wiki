@@ -37,6 +37,9 @@ Outra forma de de envio de código por meio de terminal é utilizando a função
 Dê um duplo enter e se tudo ocorrer perfeitamente,  você já poderá escrever seus códigos por linha de comando. 
 
 Para abilitar WIfi
+`ap_if.ifconfig()`
+
+`sta_if.active(True)`
 
 `import webrepl_setup`
 
